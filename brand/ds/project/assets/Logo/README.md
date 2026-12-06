@@ -1,0 +1,2 @@
+# Logo
+Logotyp „barber by kate“ ve vodorovné a svislé verzi, každá ve čtyřech barevných variantách. Výchozí je `logo.svg` (černá #1f1c1a + červená #a51c29) na karamelu nebo krémové. Inverzní verze je krémová #f3ece2 + světlá červená #e0525c pro černé plochy. Mono verze mají jednu barvu: černou nebo krémovou (krémová i na červenou). Ochranná zóna = výška písmene „a“, minimální šířka vodorovného loga 140 px / 35 mm.
