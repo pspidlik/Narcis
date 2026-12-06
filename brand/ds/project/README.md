@@ -56,11 +56,12 @@ Verze (soubory jsou v sekci Assets → Logo):
 | `logo-inverzni.svg`: krémová + světlá červená | na černé ploše |
 | `logo-na-vysku.svg`: „barber by“ nad „kate“ | čtvercové a úzké formáty, cedulka, razítko |
 | `logo-mono-cerna.svg` / `logo-mono-kremova.svg` | jednobarevný tisk, ražba, na fotce, na červené |
-| `profilovka-instagram.png` | profilová fotka, krémové logo na červené |
+| `instagram/profilovka-kremova.png` | profilová fotka (používaná): logo na výšku na krémové |
 
 Pravidla:
 
 - **Ochranná zóna** kolem loga je výška písmene „a“ ze slova „kate“. Do ní nesmí nic zasahovat.
+- **Detaily břitvy** (čep a linka ostří) jsou ve všech souborech skutečné otvory, takže prosvítá podklad. Jednobarevné verze jsou opravdu jednobarevné (razítko, ražba, řezaná fólie).
 - **Minimální velikost:** vodorovné logo 140 px / 35 mm šířky, na výšku 70 px / 18 mm. Menší se detail břitvy (čep, výbrus) ztratí.
 - Logo se vkládá vždy jako hotový soubor, nikdy se nepřepisuje písmem.
 - **Nedělat:** měnit barvy mimo varianty, natahovat, otáčet, dávat stín nebo obrys, oddělovat břitvu od jména, dávat logo na rušnou část fotky.
@@ -112,7 +113,7 @@ Nepoužívat: lepicí pásky, zrnění, šum, tečky mezi slovy („Vlassalon ·
 - Okraj 72 px ze všech stran.
 - Nahoře jmenovka, pod ní ručně psaný nadpis, uprostřed motiv (křeslo, fotka), dole patička se třemi sloupci: Objednávky, Instagram a Kde.
 - Cena sedí vlevo v úrovni motivu, datum nebo doplňující info vpravo. Asymetrie je v pořádku, motiv zůstává na středu.
-- Carousel: slide 1 = háček (nový střih, cena), slide 2 = Poznej svou barberku, slide 3 = Ceník & kontakt. Číslování „1 / 3“ v patičce vpravo.
+- Carousel: slide 1 = háček (nový střih, cena), slide 2 = Poznej svou barberku (až bude skutečná fotka), poslední slide = Ceník & kontakt. Slidy se nečíslují, v patičce vlevo jen „Vlassalon, Prostějov“.
 
 ## Věrnostní karta
 

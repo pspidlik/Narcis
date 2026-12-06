@@ -10,15 +10,15 @@
      "type": "image/png"
     },
     "carousel-3-cenik.png": {
-     "blob": "6b81448bfe9728f8a2beb867e48bddb2",
+     "blob": "13a3b93e2e7facd3d1a330afecea619d",
      "name": "carousel-3-cenik.png",
-     "size": 945540,
+     "size": 4461957,
      "type": "image/png"
     },
     "profilovka-instagram.png": {
-     "blob": "e0ab3298a1151b16351d7c1fdae73475",
+     "blob": "5aa7afd94f1cf7d1616831173515a63a",
      "name": "profilovka-instagram.png",
-     "size": 77218,
+     "size": 340019,
      "type": "image/png"
     },
     "vernostni-karta-predni.png": {
@@ -47,51 +47,51 @@
   "Logo": {
    "files": {
     "logo-inverzni.svg": {
-     "blob": "51f70922afe1f30e75129bfc9de9e09d",
+     "blob": "8e90cf7f33b5405cad97f9b935835ea1",
      "name": "logo-inverzni.svg",
-     "size": 20158,
+     "size": 20316,
      "type": "image/svg+xml"
     },
     "logo-mono-cerna.svg": {
-     "blob": "aec30037a5ec25ccee67d92aa2e70f16",
+     "blob": "a09e4c1ee931e745ea85017ff50510f2",
      "name": "logo-mono-cerna.svg",
-     "size": 20158,
+     "size": 20320,
      "type": "image/svg+xml"
     },
     "logo-mono-kremova.svg": {
-     "blob": "537e3fe6828c57ec2c85ec15c30a4d0d",
+     "blob": "f14bb39f7855c010611346d209ed4dab",
      "name": "logo-mono-kremova.svg",
-     "size": 20158,
+     "size": 20324,
      "type": "image/svg+xml"
     },
     "logo-na-vysku-inverzni.svg": {
-     "blob": "017b58c2fd9782f57b0cb660da7854eb",
+     "blob": "d38eb294232933b9e2d1208c2a6b842d",
      "name": "logo-na-vysku-inverzni.svg",
-     "size": 20427,
+     "size": 20603,
      "type": "image/svg+xml"
     },
     "logo-na-vysku-mono-cerna.svg": {
-     "blob": "7e4b4d5b8d6ca476e0dd0dc8bec11ee9",
+     "blob": "b5a505e35133dee955ffe5639bbff760",
      "name": "logo-na-vysku-mono-cerna.svg",
-     "size": 20427,
+     "size": 20607,
      "type": "image/svg+xml"
     },
     "logo-na-vysku-mono-kremova.svg": {
-     "blob": "16c462422bd0d975f04fd3aeda92bf8d",
+     "blob": "5775773e0132491de98d1ba8deb3a4e3",
      "name": "logo-na-vysku-mono-kremova.svg",
-     "size": 20427,
+     "size": 20611,
      "type": "image/svg+xml"
     },
     "logo-na-vysku.svg": {
-     "blob": "5e5a79375cdb4876e6f21513f0dca63c",
+     "blob": "198f3793e7b242bdb71bc10c622a40fc",
      "name": "logo-na-vysku.svg",
-     "size": 20427,
+     "size": 20585,
      "type": "image/svg+xml"
     },
     "logo.svg": {
-     "blob": "0db5dba544172a8513424cfdc645a19f",
+     "blob": "9936aac333f64e9598450258534ae6b6",
      "name": "logo.svg",
-     "size": 20158,
+     "size": 20298,
      "type": "image/svg+xml"
     }
    },
@@ -124,9 +124,9 @@
  ],
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-06T20:30:00Z",
+  "at": "2026-12-06T21:00:00Z",
   "via": "Claude Code",
-  "note": "Otevření 12. 12. 2026, objednávky od 7. 12."
+  "note": "Břitva s průhlednými otvory, ceník bez číslování, krémová profilovka"
  },
  "layout": "files",
  "libraries": [],
