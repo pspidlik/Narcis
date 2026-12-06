@@ -1,8 +1,6 @@
 BARBER BY KATE – BALÍČEK
 ========================
 
-Ahoj Káťo, tady je všechno, co potřebuješ na start.
-Otevíráš 12. 12. 2026, objednávky bereš už od 7. 12. 2026.
 
 
 1) INSTAGRAM – PRVNÍ PŘÍSPĚVEK (složka 1-instagram-prvni-prispevek)
@@ -45,9 +43,7 @@ Tip: přepni účet na profesionální (Nastavení > Typ účtu), kategorie
 „Holičství“, a přidej tlačítko „Zavolat“ s telefonem.
 
 Další příspěvek: představení. Tvoje skutečná fotka u křesla a pár vět
-o tobě (kde ses učila, co ráda stříháš). Pošli fotku a zpracuju ji
-do stejného stylu.
-
+o tobě (kde ses učila, co ráda stříháš).
 
 3) VĚRNOSTNÍ KARTA – TISK (složka 3-vernostni-karta-tisk)
 ---------------------------------------------------------
@@ -71,8 +67,7 @@ Jak s kartou pracovat:
     předtištěné.
   - Vždy vyplň JMÉNO a VYDÁNO (datum). Bez data neplatí 12 měsíců.
   - Razítko za každý pánský střih, šestý střih je zdarma.
-  - Potřebuješ razítko (kulaté, červené). Pokud ho ještě nemáš, objednej
-    ho spolu s kartami.
+  - Potřebuješ razítko (kulaté, červené).
 
 
 4) LOGO (složka 4-logo)
