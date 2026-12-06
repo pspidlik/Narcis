@@ -15,7 +15,7 @@ Tyhle údaje se opisují doslova. Když se něco změní, opraví se nejdřív t
 | Instagram | @barber.by.kate |
 | Telefon | +420 777 787 147 |
 | Kde | Vlassalon, Fanderlíkova 4600/7, Prostějov, 3 min od zámku |
-| Otevírá | 7. 12. 2026 |
+| Otevírá | 11. 12. 2026 (objednávky už od 7. 12. 2026) |
 | Objednávky | telefonem, přes Instagram (DM) nebo osobně |
 | Pánský střih (jakýkoliv, vč. stylingu) | 179 Kč |
 | Úprava vousů strojkem (tvar, kontury) | 100 Kč |
@@ -36,7 +36,7 @@ Tykáme. Krátké věty. Čísla místo přídavných jmen.
 
 | Ano | Ne |
 |---|---|
-| Od 7. prosince stříhám chlapy ve Vlassalonu. | Vážení zákazníci, s radostí oznamujeme otevření… |
+| Od 11. prosince stříhám chlapy ve Vlassalonu. Objednat se můžeš už teď. | Vážení zákazníci, s radostí oznamujeme otevření… |
 | Pánský střih 179 Kč. | Ceny již od neuvěřitelných 179 Kč!!! |
 | Napiš mi do DM. | Neváhejte nás kontaktovat. |
 | Každý 6. střih zdarma. | Super věrnostní program plný výhod 🔥🔥🔥 |

@@ -4,9 +4,9 @@
   "Aplikace": {
    "files": {
     "carousel-1-nova-barberka.png": {
-     "blob": "dbdd99cedb6710375f2b51e01fcea365",
+     "blob": "f43a6cd268dd346685a6322dd23dcff0",
      "name": "carousel-1-nova-barberka.png",
-     "size": 1110155,
+     "size": 1115131,
      "type": "image/png"
     },
     "carousel-3-cenik.png": {
@@ -124,9 +124,9 @@
  ],
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-06T15:47:06Z",
+  "at": "2026-12-06T15:49:55Z",
   "via": "Claude Code",
-  "note": "Logo: hřeben nahrazen břitvou pod „kate“."
+  "note": "Otevření 11. 12. 2026, objednávky od 7. 12."
  },
  "layout": "files",
  "libraries": [],
