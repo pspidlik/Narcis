@@ -45,7 +45,7 @@ Emoji nejvýš jedno na příspěvek, v popisku, nikdy v grafice. Slova „barbe
 
 ## Logo
 
-Logotyp **barber by kate** je vysázený písmem Fraunces. Slovo „kate“ je v kurzívě a červené. Ocásek písmene „y“ přechází v hřbet hřebenu, který podtrhuje jméno: nástroj je součástí písma, ne obrázek vedle něj.
+Logotyp **barber by kate** je vysázený písmem Fraunces. Slovo „kate“ je v kurzívě a červené a podtrhuje ho otevřená břitva ve stejné barvě: řemeslo podepisuje jméno.
 
 Verze (soubory jsou v sekci Assets → Logo):
 
@@ -60,9 +60,9 @@ Verze (soubory jsou v sekci Assets → Logo):
 Pravidla:
 
 - **Ochranná zóna** kolem loga je výška písmene „a“ ze slova „kate“. Do ní nesmí nic zasahovat.
-- **Minimální velikost:** vodorovné logo 140 px / 35 mm šířky, na výšku 70 px / 18 mm. Menší se zuby hřebenu slijí.
+- **Minimální velikost:** vodorovné logo 140 px / 35 mm šířky, na výšku 70 px / 18 mm. Menší se detail břitvy (čep, výbrus) ztratí.
 - Logo se vkládá vždy jako hotový soubor, nikdy se nepřepisuje písmem.
-- **Nedělat:** měnit barvy mimo varianty, natahovat, otáčet, dávat stín nebo obrys, oddělovat hřeben od písma, dávat logo na rušnou část fotky.
+- **Nedělat:** měnit barvy mimo varianty, natahovat, otáčet, dávat stín nebo obrys, oddělovat břitvu od jména, dávat logo na rušnou část fotky.
 
 ## Barvy
 
@@ -92,7 +92,7 @@ Hierarchie na postu: jeden ručně psaný nadpis, pak jedno číslo (cena), pak 
 ## Grafické prvky
 
 - **Velké slovo v pozadí:** jedno slovo krémově za hlavním motivem, například NAKRÁTKO. Motiv ho smí překrýt. Jen jedno na post.
-- **Hřeben:** z loga se smí vyjmout jen celý, jako oddělovač pod jménem nebo nadpisem, ve stejné barvě jako okolní text.
+- **Břitva:** z loga se smí vyjmout jen celá, jako podtržení pod jménem nebo nadpisem, vodorovně a v barvě `akcent`. Nikdy jako ilustrace zbraně (otočená špičkou k obličeji, „krvavé“ efekty).
 - **Linky:** 1,5 px v barvě `linka` (patička, řádky ceníku). V ceníku vede od názvu k ceně tečkovaná vodicí linka.
 - **Razítka:** kruhová, vybledlá a „roztrhaná“, červená. Jen na věrnostní kartě a v jejím zobrazení.
 - **Jmenovka:** KATEŘINA ŠŤASTNÁ verzálkami s krátkými linkami po stranách, nahoře uprostřed každého postu.

@@ -1,22 +1,101 @@
 {
  "v": 3,
- "layout": "files",
- "createdOnFiles": {
-  "v": 1,
-  "at": "2026-12-06T15:43:51Z"
- },
- "title": "Barber by Kate",
- "namespace": "BarberByKate",
- "libraries": [],
- "sections": {},
- "groups": [
-  "Logo",
-  "Aplikace"
- ],
  "assetGroups": {
+  "Aplikace": {
+   "files": {
+    "carousel-1-nova-barberka.png": {
+     "blob": "dbdd99cedb6710375f2b51e01fcea365",
+     "name": "carousel-1-nova-barberka.png",
+     "size": 1110155,
+     "type": "image/png"
+    },
+    "carousel-3-cenik.png": {
+     "blob": "6b81448bfe9728f8a2beb867e48bddb2",
+     "name": "carousel-3-cenik.png",
+     "size": 945540,
+     "type": "image/png"
+    },
+    "profilovka-instagram.png": {
+     "blob": "e0ab3298a1151b16351d7c1fdae73475",
+     "name": "profilovka-instagram.png",
+     "size": 77218,
+     "type": "image/png"
+    },
+    "vernostni-karta-predni.png": {
+     "blob": "46bb33d832c39d1b7ba3b3661f77c9b9",
+     "name": "vernostni-karta-predni.png",
+     "size": 311929,
+     "type": "image/png"
+    },
+    "vernostni-karta-zadni.png": {
+     "blob": "dd3e3a67df93644d8ade358ebf33b3e3",
+     "name": "vernostni-karta-zadni.png",
+     "size": 472000,
+     "type": "image/png"
+    }
+   },
+   "name": "Aplikace",
+   "order": [
+    "profilovka-instagram.png",
+    "carousel-1-nova-barberka.png",
+    "carousel-3-cenik.png",
+    "vernostni-karta-predni.png",
+    "vernostni-karta-zadni.png"
+   ],
+   "tile": "m"
+  },
   "Logo": {
+   "files": {
+    "logo-inverzni.svg": {
+     "blob": "51f70922afe1f30e75129bfc9de9e09d",
+     "name": "logo-inverzni.svg",
+     "size": 20158,
+     "type": "image/svg+xml"
+    },
+    "logo-mono-cerna.svg": {
+     "blob": "aec30037a5ec25ccee67d92aa2e70f16",
+     "name": "logo-mono-cerna.svg",
+     "size": 20158,
+     "type": "image/svg+xml"
+    },
+    "logo-mono-kremova.svg": {
+     "blob": "537e3fe6828c57ec2c85ec15c30a4d0d",
+     "name": "logo-mono-kremova.svg",
+     "size": 20158,
+     "type": "image/svg+xml"
+    },
+    "logo-na-vysku-inverzni.svg": {
+     "blob": "017b58c2fd9782f57b0cb660da7854eb",
+     "name": "logo-na-vysku-inverzni.svg",
+     "size": 20427,
+     "type": "image/svg+xml"
+    },
+    "logo-na-vysku-mono-cerna.svg": {
+     "blob": "7e4b4d5b8d6ca476e0dd0dc8bec11ee9",
+     "name": "logo-na-vysku-mono-cerna.svg",
+     "size": 20427,
+     "type": "image/svg+xml"
+    },
+    "logo-na-vysku-mono-kremova.svg": {
+     "blob": "16c462422bd0d975f04fd3aeda92bf8d",
+     "name": "logo-na-vysku-mono-kremova.svg",
+     "size": 20427,
+     "type": "image/svg+xml"
+    },
+    "logo-na-vysku.svg": {
+     "blob": "5e5a79375cdb4876e6f21513f0dca63c",
+     "name": "logo-na-vysku.svg",
+     "size": 20427,
+     "type": "image/svg+xml"
+    },
+    "logo.svg": {
+     "blob": "0db5dba544172a8513424cfdc645a19f",
+     "name": "logo.svg",
+     "size": 20158,
+     "type": "image/svg+xml"
+    }
+   },
    "name": "Logo",
-   "tile": "l",
    "order": [
     "logo.svg",
     "logo-inverzni.svg",
@@ -27,110 +106,31 @@
     "logo-na-vysku-mono-cerna.svg",
     "logo-na-vysku-mono-kremova.svg"
    ],
-   "files": {
-    "logo.svg": {
-     "name": "logo.svg",
-     "blob": "4bd4e7e5422fb5e9949325953c908c52",
-     "size": 21011,
-     "type": "image/svg+xml"
-    },
-    "logo-inverzni.svg": {
-     "name": "logo-inverzni.svg",
-     "blob": "1fde9e13af57e13afe90d727b894e8b3",
-     "size": 21011,
-     "type": "image/svg+xml"
-    },
-    "logo-mono-cerna.svg": {
-     "name": "logo-mono-cerna.svg",
-     "blob": "1ab19b21f9443431d5ab342ecaa5321d",
-     "size": 21011,
-     "type": "image/svg+xml"
-    },
-    "logo-mono-kremova.svg": {
-     "name": "logo-mono-kremova.svg",
-     "blob": "49b8bae38cc04fabf96716a5687da0da",
-     "size": 21011,
-     "type": "image/svg+xml"
-    },
-    "logo-na-vysku.svg": {
-     "name": "logo-na-vysku.svg",
-     "blob": "140e5f10d06168b7a1f898973063a990",
-     "size": 20951,
-     "type": "image/svg+xml"
-    },
-    "logo-na-vysku-inverzni.svg": {
-     "name": "logo-na-vysku-inverzni.svg",
-     "blob": "7a811e25cd2bd7503cbd14c086c0d16f",
-     "size": 20951,
-     "type": "image/svg+xml"
-    },
-    "logo-na-vysku-mono-cerna.svg": {
-     "name": "logo-na-vysku-mono-cerna.svg",
-     "blob": "828e172edd1ae8de6c8a0f096e808eb1",
-     "size": 20951,
-     "type": "image/svg+xml"
-    },
-    "logo-na-vysku-mono-kremova.svg": {
-     "name": "logo-na-vysku-mono-kremova.svg",
-     "blob": "49e0f00305eff4b136c6a5ffb7650457",
-     "size": 20951,
-     "type": "image/svg+xml"
-    }
-   }
-  },
-  "Aplikace": {
-   "name": "Aplikace",
-   "tile": "m",
-   "order": [
-    "profilovka-instagram.png",
-    "carousel-1-nova-barberka.png",
-    "carousel-3-cenik.png",
-    "vernostni-karta-predni.png",
-    "vernostni-karta-zadni.png"
-   ],
-   "files": {
-    "profilovka-instagram.png": {
-     "name": "profilovka-instagram.png",
-     "blob": "ce49254728cdd503ad0614c4774e8b29",
-     "size": 72561,
-     "type": "image/png"
-    },
-    "carousel-1-nova-barberka.png": {
-     "name": "carousel-1-nova-barberka.png",
-     "blob": "dbdd99cedb6710375f2b51e01fcea365",
-     "size": 1110155,
-     "type": "image/png"
-    },
-    "carousel-3-cenik.png": {
-     "name": "carousel-3-cenik.png",
-     "blob": "6b81448bfe9728f8a2beb867e48bddb2",
-     "size": 945540,
-     "type": "image/png"
-    },
-    "vernostni-karta-predni.png": {
-     "name": "vernostni-karta-predni.png",
-     "blob": "46bb33d832c39d1b7ba3b3661f77c9b9",
-     "size": 311929,
-     "type": "image/png"
-    },
-    "vernostni-karta-zadni.png": {
-     "name": "vernostni-karta-zadni.png",
-     "blob": "dd3e3a67df93644d8ade358ebf33b3e3",
-     "size": 472000,
-     "type": "image/png"
-    }
-   }
+   "tile": "l"
   }
  },
  "blobs": {},
+ "createdOnFiles": {
+  "at": "2026-12-06T15:43:51Z",
+  "v": 1
+ },
  "docs": {
   "readme": "project/README.md",
   "sections": []
  },
+ "groups": [
+  "Logo",
+  "Aplikace"
+ ],
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-06T15:43:51Z",
+  "at": "2026-12-06T15:47:06Z",
   "via": "Claude Code",
-  "note": "První verze identity: logo, barvy, písma, pravidla, šablony."
- }
+  "note": "Logo: hřeben nahrazen břitvou pod „kate“."
+ },
+ "layout": "files",
+ "libraries": [],
+ "namespace": "BarberByKate",
+ "sections": {},
+ "title": "Barber by Kate"
 }
