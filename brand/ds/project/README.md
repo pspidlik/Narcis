@@ -20,12 +20,13 @@ Tyhle údaje se opisují doslova. Když se něco změní, opraví se nejdřív t
 | Pánský střih (jakýkoliv, vč. stylingu) | 179 Kč |
 | Úprava vousů strojkem (tvar, kontury) | 100 Kč |
 | Mytí vlasů ke střihu | 50 Kč |
+| Poznámka pod ceníkem | „Cena se může lišit podle časové náročnosti střihu. Vždy se domluvíme předem.“ |
 | Věrnostní karta | každý 6. pánský střih zdarma, první razítko je dárek, platnost 12 měsíců, jen u Kateřiny |
 
 ## Osobnost značky
 
 - **Osobní.** Jedno křeslo, jedna barberka. Píše se v první osobě („stříhám“, „otevírám“), ne „náš salon“.
-- **Poctivá.** Konkrétní ceny bez „od“ a „na dotaz“. Co je na plakátu, to platí.
+- **Poctivá.** Konkrétní ceny bez „od“ a „na dotaz“. Když je střih časově náročnější, cena se řekne předem, nikdy až u placení.
 - **Sebevědomá, ne laciná.** Nízká cena není sleva. Nikdy „AKCE!!!“, „levně“, výkřiky a blikající štítky.
 
 Pro koho: kluci a chlapi zhruba 15–40 z Prostějova, kteří chtějí dobře vypadat a nechtějí platit za drink a masáž.
