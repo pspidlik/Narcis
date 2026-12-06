@@ -67,7 +67,7 @@ Pravidla:
 
 ## Barvy
 
-Poměr ploch: **karamel ~60 %, černá ~25 %, krémová ~5 %, červená ~10 %.** Zlatá existuje jen jako fólie na kartě.
+Poměr ploch: **karamel ~60 %, černá ~25 %, krémová ~5 %, červená ~10 %.** Jiné barvy (ani zlatá) se nepoužívají.
 
 | Token | Hex | Role |
 |---|---|---|
@@ -76,7 +76,6 @@ Poměr ploch: **karamel ~60 %, černá ~25 %, krémová ~5 %, červená ~10 %.**
 | `cervena` | #a51c29 | podpis: ručně psané nadpisy, ceny, „kate“ |
 | `kremova` | #f3ece2 | text na tmavé, velké slovo v pozadí |
 | `hneda` | #7a5a3a | štítky, popisky (jen ≥19 px tučně) |
-| `zlata` | #b8945a | pouze ražba fólií |
 
 Kontrasty: černá na karamelu 11:1, červená na karamelu 5:1, krémová na červené 6,4:1. Červená na černé má jen 2,3:1, proto se na tmavém používá `cervena-svetla`. Na tmavý okraj přechodu (`karamel-tmavy`) se nepíše drobný hnědý text.
 
@@ -117,7 +116,7 @@ Nepoužívat: lepicí pásky, zrnění, šum, tečky mezi slovy („Vlassalon ·
 
 ## Věrnostní karta
 
-Formát 85 × 55 mm, spadávka 3 mm, rohy zaoblené 3 mm. Nenatíraný ofsetový papír 350 g/m² bez laminace, aby razítko nerozmazalo. Zlatá jen jako fólie. Přední strana: černá s krémovou siluetou hlavy a jménem. Zadní strana: krémová, 6 políček 3 + 3, první razítko DÁREK předtištěné, šesté políčko ZDARMA.
+Formát 85 × 55 mm, spadávka 3 mm, rohy zaoblené 3 mm. Nenatíraný ofsetový papír 350 g/m² bez laminace, aby razítko nerozmazalo. Tisk jen CMYK, bez zlaté fólie: přechod mezi černou a krémovou je čistý šikmý řez. Přední strana: vlevo černá s krémovou siluetou hlavy, jménem a krátkou linkou v `cervena-svetla`, vpravo krémová se 6 políčky 3 + 3, první razítko DÁREK předtištěné, šesté políčko ZDARMA. Zadní strana: vlevo krémová s pravidly a poli Jméno a Vydáno, vpravo černá s logem na výšku (inverzní) a kontaktem.
 
 ## Kde jsou zdrojové soubory
 
