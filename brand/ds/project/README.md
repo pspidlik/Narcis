@@ -116,7 +116,7 @@ Nepoužívat: lepicí pásky, zrnění, šum, tečky mezi slovy („Vlassalon ·
 
 ## Věrnostní karta
 
-Formát 85 × 55 mm, spadávka 3 mm, rohy zaoblené 3 mm. Nenatíraný ofsetový papír 350 g/m² bez laminace, aby razítko nerozmazalo. Tisk jen CMYK, bez zlaté fólie: přechod mezi černou a krémovou je čistý šikmý řez. Přední strana: vlevo černá s krémovou siluetou hlavy, jménem a krátkou linkou v `cervena-svetla`, vpravo krémová se 6 políčky 3 + 3, první razítko DÁREK předtištěné, šesté políčko ZDARMA. Zadní strana: vlevo krémová s pravidly a poli Jméno a Vydáno, vpravo černá s logem na výšku (inverzní) a kontaktem.
+Formát 85 × 55 mm, spadávka 3 mm, rohy zaoblené 3 mm. Nenatíraný ofsetový papír 350 g/m² bez laminace, aby razítko nerozmazalo. Tisk jen CMYK, bez zlaté fólie: přechod mezi černou a krémovou je čistý šikmý řez. Pravidla pro tisk: text v černé jen 100 % K, šedé popisky jen jako tón K (žádné průhlednosti), nejmenší písmo 6 pt (světlé na černé taky), černá plocha jako sytá černá 40/30/30/100. Přední strana: vlevo černá s krémovou siluetou hlavy, jménem a krátkou linkou v `cervena-svetla`, vpravo krémová se 6 políčky 3 + 3, první razítko DÁREK předtištěné, šesté políčko ZDARMA. Zadní strana: vlevo krémová s pravidly a poli Jméno a Vydáno, vpravo černá s logem na výšku (inverzní) a kontaktem.
 
 ## Kde jsou zdrojové soubory
 
