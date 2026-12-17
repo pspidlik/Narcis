@@ -1,0 +1,64 @@
+PROMPT PRO CHATGPT: FOTKA IPHONU PRO PÁTEČNÍ POST
+=================================================
+
+Doporučený postup: nech vygenerovat telefon s ČERNÝM (vypnutým) displejem,
+pošli fotku Claudovi a ten do displeje vloží lock screen s ostrým textem.
+ChatGPT umí text, ale česká diakritika a drobné písmo v UI se často rozbijí.
+
+
+1) FOTKA S VYPNUTÝM DISPLEJEM (doporučeno)
+-----------------------------------------
+Real photograph, shot on iPhone, straight top-down overhead view, 4:5 portrait format.
+An Apple iPhone 15 Pro in Black Titanium lies flat on a dark walnut wood table,
+perfectly vertical and centered, front side up. The phone fills about 60 % of the
+image width and the whole phone is visible with a small margin around it.
+The screen is completely black and switched off, no reflections, no glare, no
+content on the screen. The Dynamic Island is visible at the top of the screen.
+A small fresh fir sprig lies loosely near the bottom right corner, partly cut off by
+the frame. Soft daylight from a window on the left, gentle natural shadow under the
+phone, visible wood grain, warm and calm mood. Slightly imperfect, unedited,
+photorealistic, no illustration, no 3D render, no text, no logos, no hands, no people.
+
+Varianty pozadí (nahraď "dark walnut wood table"):
+- "dark walnut wood table"            → teplé, tmavé, vánoční (doporučeno)
+- "deep burgundy wool felt"           → navazuje na červenou značky, výraznější
+- "smooth matte black stone surface"  → elegantní, ale černý telefon méně vynikne
+
+
+2) CELÉ VČETNĚ OBRAZOVKY (zkus, ale zkontroluj každé písmeno)
+------------------------------------------------------------
+Použij stejný prompt jako v bodě 1, jen větu o černém displeji nahraď tímto:
+
+The screen is turned on and shows the iOS lock screen. Wallpaper: smooth plain
+caramel color #E6D0B1 with a very soft lighter glow at the top. At the top: a small
+lock icon, then the date "pátek 18. prosince" and a large clock "9:41" in dark
+brown-black #1F1C1A, iOS system font. Below the clock a slim translucent widget
+with a small red warning triangle and the text "Štědrý den  za 6 dní".
+In the lower half two stacked iOS notifications, the first slightly overlapping
+the second. Both have a dark red rounded app icon and the app name
+"barber.by.kate". First notification, time "teď": bold title "Čerstvě na Vánoce",
+text "Ještě mám pár volných míst před Štědrým dnem. Napiš mi do DM."
+Second notification, time "před 2 h": bold title "Věrnostní karta",
+text "Každý 6. střih u mě máš zdarma." All text must be spelled exactly as given,
+including Czech diacritics.
+
+Kontrola po vygenerování: háčky a čárky (Š, ě, ř, í, á), "9:41", "barber.by.kate",
+žádná slova navíc. Pokud je cokoli špatně, použij raději bod 1.
+
+
+3) NEJLEPŠÍ VARIANTA: NAHRAJ OBRAZOVKU JAKO PŘÍLOHU
+--------------------------------------------------
+Nahraj do ChatGPT soubor OBRAZOVKA-pro-chatgpt.png a napiš:
+
+Create a real photograph, shot on iPhone, straight top-down view, 4:5 portrait.
+An Apple iPhone 15 Pro in Black Titanium lies flat and centered on a smooth
+off-white matte plaster surface, the phone fills about 65 % of the image width.
+The phone screen shows EXACTLY the attached image: keep every word, letter,
+icon, color and position unchanged, do not redraw or translate the text.
+Natural screen brightness that matches the room light, a very subtle glass
+reflection, thin even black border around the display. Soft daylight from the
+left, gentle shadow under the phone. A small fresh fir sprig lies loosely in the
+bottom right corner, partly cut off by the frame. Calm, minimal, slightly
+imperfect, unedited, photorealistic, no hands, no people, no extra text.
+
+Kontrola: porovnej text na displeji s přílohou písmeno po písmenu.
