@@ -5,7 +5,7 @@ barber by kate · Kateřina Šťastná
 JAK NA TO (důležité)
 ==================================================================
 1. ChatGPT generuje JEN ilustraci hlavy, žádný text.
-   České znaky (ř, ů, ě) a písmo Mea Culpa neumí spolehlivě.
+   České znaky (ř, ů, ě) a ozdobná písma neumí spolehlivě.
    Text (název střihu a tabulka) se doplní v Canvě nebo ho dodělám já.
 2. Všechny hlavy generuj v JEDNOM chatu. Model si pak drží
    stejný styl. Začni promptem 1, další střihy dávej promptem 2.
@@ -99,8 +99,8 @@ Pořadí pozadí ve feedu střídej: krémová → karamelová → černá.
 Na černém pozadí přebarvi ilustraci na #E0525C.
 
 PÍSMA
-- Mea Culpa: jen název střihu. Max. 3 slova. Velikost asi 200 px.
-  V Canvě zúžit na 86 % šířky (nebo nechat, pokud to nejde).
+- Instrument Serif, kurzíva (Italic): jen název střihu. Max. 3 slova.
+  Velikost asi 200 px. (Mea Culpa se už nepoužívá, byla špatně čitelná.)
 - Schibsted Grotesk: všechno ostatní.
     štítek nahoře „STŘIHOPIS“: 22 px, ExtraBold, velká písmena,
       prostrkání 0,24 em, 55 % průhlednost, na střed, 84 px od horního okraje
@@ -111,7 +111,7 @@ ROZLOŽENÍ KARTY (shora dolů)
 1. Štítek STŘIHOPIS: 84 px od horního okraje, na střed.
 2. Ilustrace hlavy: šířka zhruba 430 px, na střed, začíná zhruba 150 px
    od horního okraje.
-3. Název střihu (Mea Culpa): na střed, horní hrana zhruba 740 px.
+3. Název střihu (Instrument Serif kurzíva): na střed, horní hrana zhruba 740 px.
 4. Tabulka: od 1000 px, okraje 150 px zleva i zprava.
    Tři řádky, každý oddělený tenkou linkou (barva textu, 13 % průhlednost):
      Nahoře   2–5 cm

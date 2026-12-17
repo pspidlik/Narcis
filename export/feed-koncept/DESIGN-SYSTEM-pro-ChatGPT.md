@@ -60,9 +60,11 @@ Jedna myšlenka: **poctivý barber střih za férovou cenu, od holky, která si 
 
 | Písmo | K čemu | Pravidla |
 |---|---|---|
-| **Mea Culpa** | ručně psaný nadpis | vždy červeně, max. **3 slova**, nikdy verzálkami, zúžit na 86 % šířky, jen **jeden** na obrázek |
+| **Instrument Serif, kurzíva** | nadpis | vždy červeně (na černé světle červeně), max. **3–4 slova**, nikdy verzálkami, jen **jeden** nadpis na obrázek |
 | **Schibsted Grotesk** | všechen ostatní text | Black 900 ceny, ExtraBold 800 štítky VERZÁLKAMI s prostrkáním, SemiBold 600 odstavce |
 | **Fraunces** | jen logo | nikdy na jiný text |
+
+> Písmo Mea Culpa se už **nepoužívá** (bylo špatně čitelné). Zůstává jen na prvních dvou postech z otevření.
 
 Všechna písma jsou zdarma na Google Fonts.
 
@@ -99,7 +101,7 @@ Všechna písma jsou zdarma na Google Fonts.
 Shora dolů:
 1. Štítek `STŘIHOPIS`: Schibsted ExtraBold 22 px, verzálky, prostrkání 0,24 em, 55 % průhlednost, na střed, 84 px od horního okraje.
 2. Ilustrace hlavy zezadu: na střed, šířka zhruba 430 px, začíná zhruba 150 px od horního okraje.
-3. Název střihu: Mea Culpa, červeně, zhruba 200 px, na střed, horní hrana zhruba 740 px.
+3. Název střihu: Instrument Serif kurzíva, červeně, zhruba 200 px, na střed, horní hrana zhruba 740 px.
 4. Tabulka od 1000 px, okraje 150 px, tři řádky oddělené tenkou linkou (např. Nahoře 2–5 cm / Údržba 3 týdny / Cena 179 Kč).
 
 Na černém pozadí se ilustrace i nadpis dělají ve světle červené `#E0525C`, text v krémové.
@@ -125,7 +127,7 @@ Na černém pozadí se ilustrace i nadpis dělají ve světle červené `#E0525C
 
 ### 7b. Šablona Z KŘESLA (deník)
 
-- Vlevo nahoře štítek `Z KŘESLA` (stejný styl jako u Střihopisu), pod ním den v týdnu písmem Mea Culpa červeně („Úterý“).
+- Vlevo nahoře štítek `Z KŘESLA` (stejný styl jako u Střihopisu), pod ním den v týdnu písmem Instrument Serif kurzíva červeně („Úterý“).
 - Pod tím 1–3 krátké věty Schibsted SemiBold zhruba 52 px, zarovnané vlevo, okraj 110 px.
 - Vlevo dole podpis „Káťa“ červeně, Schibsted Bold.
 - Varianta **PTÁTE SE:** červené pozadí, krémový text, velká otázka (Schibsted ExtraBold zhruba 92 px) a krátká odpověď dole.
@@ -146,7 +148,7 @@ Na černém pozadí se ilustrace i nadpis dělají ve světle červené `#E0525C
 **Prompt pro realistické zátiší:** začni „Real photograph, shot on iPhone 15, top-down:“, popiš předmět a barvu papíru (hex), přidej drobné nedokonalosti (vlasy, prach, škrábanec) a ostré světlo z okna. Zakonči „no people, no background objects, unedited, no illustration, no 3D render, photorealistic, not a polished product shot“.
 Nepoužívej slova cinematic, moody, luxury, premium, bokeh, golden hour.
 
-**Text do obrázků negeneruj.** Čeština s diakritikou a písmo Mea Culpa se v generovaném obrázku rozbijí. Text se sází zvlášť (Canva / šablona).
+**Text do obrázků negeneruj.** Čeština s diakritikou a písmo Instrument Serif kurzíva se v generovaném obrázku rozbijí. Text se sází zvlášť (Canva / šablona).
 
 ## 9. Popisek k postu (šablona)
 
@@ -161,7 +163,7 @@ Max. 1 emoji. Hashtagy max. 3–5 a lokální (#prostejov #barberprostejov).
 ## 10. Kontrola před zveřejněním
 
 - [ ] Jen barvy z bodu 3, žádná zlatá.
-- [ ] Max. jeden nadpis Mea Culpa, max. 3 slova.
+- [ ] Max. jeden nadpis (Instrument Serif kurzíva), max. 3–4 slova.
 - [ ] Žádné tečky mezi slovy, žádné nůžky, žádné číslování.
 - [ ] Ceny a údaje sedí s bodem 1.
 - [ ] Žádný generovaný člověk ani prostředí.
