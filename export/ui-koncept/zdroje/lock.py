@@ -20,11 +20,11 @@ html=f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidde
  <svg style="position:absolute;top:118px;left:50%;transform:translateX(-50%)" width="26" height="34" viewBox="0 0 26 34"><path d="M6 15V10a7 7 0 0114 0v5" stroke="{INK}" stroke-width="3.5" fill="none"/><rect x="1" y="14" width="24" height="19" rx="5" fill="{INK}"/></svg>
  <div style="position:absolute;top:166px;left:0;right:0;text-align:center;font-size:38px;font-weight:600;color:{INK}cc">pátek 18. prosince</div>
  <div style="position:absolute;top:200px;left:0;right:0;text-align:center;font-size:250px;font-weight:600;letter-spacing:-.03em;line-height:1;color:#a51c29">9:41</div>
- <div style="position:absolute;top:480px;left:50%;transform:translateX(-50%);width:330px;padding:18px 26px;border-radius:30px;background:rgba(251,248,243,.45);backdrop-filter:blur(20px);color:{INK}">
-   <div style="font-size:26px;font-weight:600;opacity:.7">Štědrý den</div><div style="font-size:40px;font-weight:700">za 6 dní</div></div>
- <div style="position:absolute;top:820px;left:28px;right:28px">
+ <div style="position:absolute;top:480px;left:60px;right:60px;padding:24px 34px;border-radius:34px;background:rgba(251,248,243,.45);backdrop-filter:blur(20px);color:{INK};display:flex;align-items:center;gap:28px">
+   <svg width="58" height="52" viewBox="0 0 58 52"><path d="M25.5 4a4 4 0 017 0l23 40a4 4 0 01-3.5 6h-46A4 4 0 012.5 44z" fill="#a51c29"/><rect x="26.5" y="16" width="5" height="18" rx="2.5" fill="#fbf8f3"/><circle cx="29" cy="41" r="3.2" fill="#fbf8f3"/></svg><div><div style="font-size:28px;font-weight:600;opacity:.7">Štědrý den</div><div style="font-size:42px;font-weight:700">za 6 dní</div></div></div>
+ <div style="position:absolute;top:740px;left:28px;right:28px">
    {nt('barber.by.kate','<b style="font-weight:600">Čerstvě na Vánoce</b><br>Ještě mám pár volných míst před Štědrým dnem. Napiš mi do DM.','teď')}
-   <div style="margin:0 34px;height:26px;border-radius:0 0 34px 34px;background:rgba(251,248,243,.5);backdrop-filter:blur(30px)"></div>
+   {nt('barber.by.kate','<b style="font-weight:600">Věrnostní karta</b><br>Každý 6. střih u mě máš zdarma.','před 2 h','margin-top:14px')}
  </div>
 </div></div></div>'''
 open('lock.html','w').write(f'<!doctype html><meta charset="utf-8">{F}{html}')
