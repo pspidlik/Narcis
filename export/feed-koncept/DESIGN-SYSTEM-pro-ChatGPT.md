@@ -64,7 +64,7 @@ Jedna myšlenka: **poctivý barber střih za férovou cenu, od holky, která si 
 | **Schibsted Grotesk** | všechen ostatní text | Black 900 ceny, ExtraBold 800 štítky VERZÁLKAMI s prostrkáním, SemiBold 600 odstavce |
 | **Fraunces** | jen logo | nikdy na jiný text |
 
-> Písmo Mea Culpa se už **nepoužívá** (bylo špatně čitelné). Zůstává jen na prvních dvou postech z otevření.
+> **Mea Culpa** (ručně psané) se už nepoužívá na nadpisy, protože bylo špatně čitelné. Smí se jen jako **malý doplněk**: podpis „Káťa“ na postech Z křesla a Díky, slovo „prosinec“ apod. u recapu. Nikdy jako hlavní nadpis.
 
 Všechna písma jsou zdarma na Google Fonts.
 
