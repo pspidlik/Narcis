@@ -9,7 +9,7 @@ Data se zapisují do `zaznamy.csv` (jeden řádek = jeden stav k datu).
 |---|---|
 | Ostříhaní zákazníci v salonu | 10 |
 | Známí a rodina navíc | neuvedeno |
-| Objednaní dopředu | 8 |
+| Objednaní dopředu | 8 (pátek 18. 12. plně obsazený) |
 | Sledující na Instagramu | doplnit |
 
 ## Co sledovat dál (stačí jednou týdně)
