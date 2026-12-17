@@ -34,7 +34,7 @@ Style:
   empty for text added later).
 - Portrait format 4:5.
 
-Haircut for this image: SKIN FADE. Hair on top 2 to 5 cm, fully red fill
+Haircut for this image: SKIN FADE. Hair on top 2–5 cm, fully red fill
 at the crown, fading to nothing (bare skin) above the ears and at the
 neckline. Sharp clean neckline.
 
@@ -46,17 +46,17 @@ position and empty space. Only change the haircut to: [STŘIH]
 
 Doplň místo [STŘIH] jeden z těchto řádků:
 
-TAPER: longer hair on top 4 to 8 cm, full red fill, gradually thinner only
+TAPER: longer hair on top 4–8 cm, full red fill, gradually thinner only
 at the very bottom near the neck and above the ears, natural soft
 neckline.
 
-CROP: textured short hair 3 to 4 cm with a short straight fringe visible as
+CROP: textured short hair 3–4 cm with a short straight fringe visible as
 a short horizontal edge at the top, sides faded medium high.
 
 BUZZ CUT: very short even hair all over, the whole hair area is a light
 uniform red tint (about 30 % strength), no fade, clean neckline.
 
-CLASSIC SIDE PART (klasika): hair 4 to 6 cm combed to one side, visible
+CLASSIC SIDE PART (klasika): hair 4–6 cm combed to one side, visible
 part line as a thin cream line on the left, sides short but not faded to
 skin, tapered neckline.
 
@@ -114,7 +114,7 @@ ROZLOŽENÍ KARTY (shora dolů)
 3. Název střihu (Instrument Serif kurzíva): na střed, horní hrana zhruba 740 px.
 4. Tabulka: od 1000 px, okraje 150 px zleva i zprava.
    Tři řádky, každý oddělený tenkou linkou (barva textu, 13 % průhlednost):
-     Nahoře   2 až 5 cm
+     Nahoře   2–5 cm
      Údržba   3 týdny
      Cena     179 Kč
    (u buzz cutu místo „Nahoře“ napiš „Délka“)
@@ -131,15 +131,15 @@ PRAVIDLA
   mytí 50 Kč.
 
 ÚDAJE PRO JEDNOTLIVÉ STŘIHY (návrh, ověř s Káťou)
-- Skin fade   nahoře 2 až 5 cm   údržba 3 týdny   179 Kč
-- Taper       nahoře 4 až 8 cm   údržba 5 týdnů   179 Kč
-- Crop        nahoře 3 až 4 cm   údržba 4 týdny   179 Kč
-- Buzz cut    délka 3 až 9 mm    údržba 2 týdny   179 Kč
-- Klasika     nahoře 4 až 6 cm   údržba 5 týdnů   179 Kč
+- Skin fade   nahoře 2–5 cm   údržba 3 týdny   179 Kč
+- Taper       nahoře 4–8 cm   údržba 5 týdnů   179 Kč
+- Crop        nahoře 3–4 cm   údržba 4 týdny   179 Kč
+- Buzz cut    délka 3–9 mm    údržba 2 týdny   179 Kč
+- Klasika     nahoře 4–6 cm   údržba 5 týdnů   179 Kč
 - Vousy       strojkem                           100 Kč
 
 POPISEK K PŘÍSPĚVKU (šablona)
-  [Název střihu]. [1 až 2 věty, pro koho je a jak ho nosit, Káťiným hlasem.]
+  [Název střihu]. [1–2 věty, pro koho je a jak ho nosit, Káťiným hlasem.]
   Na údržbu se stav po [X] týdnech.
   Objednávky v DM nebo na 777 787 147.
   Ulož si to, ať to máš u sebe, až budeš vysvětlovat, co chceš.
