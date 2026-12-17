@@ -44,3 +44,21 @@ including Czech diacritics.
 
 Kontrola po vygenerování: háčky a čárky (Š, ě, ř, í, á), "9:41", "barber.by.kate",
 žádná slova navíc. Pokud je cokoli špatně, použij raději bod 1.
+
+
+3) NEJLEPŠÍ VARIANTA: NAHRAJ OBRAZOVKU JAKO PŘÍLOHU
+--------------------------------------------------
+Nahraj do ChatGPT soubor OBRAZOVKA-pro-chatgpt.png a napiš:
+
+Create a real photograph, shot on iPhone, straight top-down view, 4:5 portrait.
+An Apple iPhone 15 Pro in Black Titanium lies flat and centered on a smooth
+off-white matte plaster surface, the phone fills about 65 % of the image width.
+The phone screen shows EXACTLY the attached image: keep every word, letter,
+icon, color and position unchanged, do not redraw or translate the text.
+Natural screen brightness that matches the room light, a very subtle glass
+reflection, thin even black border around the display. Soft daylight from the
+left, gentle shadow under the phone. A small fresh fir sprig lies loosely in the
+bottom right corner, partly cut off by the frame. Calm, minimal, slightly
+imperfect, unedited, photorealistic, no hands, no people, no extra text.
+
+Kontrola: porovnej text na displeji s přílohou písmeno po písmenu.
