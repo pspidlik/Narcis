@@ -28,7 +28,7 @@ Jedna myšlenka: **poctivý barber střih za férovou cenu, od holky, která si 
 - **Osobní:** píše se v první osobě („stříhám“, „otevírám“), nikdy „náš salon“.
 - **Poctivá:** konkrétní ceny bez „od“ a „na dotaz“.
 - **Sebevědomá, ne laciná:** nikdy „AKCE!!!“, „levně“, výkřiky.
-- Cílovka: kluci a chlapi 15–40 let z Prostějova.
+- Cílovka: kluci a chlapi 15 až 40 let z Prostějova.
 
 **Tón:** tykáme, krátké věty, čísla místo přídavných jmen.
 
@@ -60,7 +60,7 @@ Jedna myšlenka: **poctivý barber střih za férovou cenu, od holky, která si 
 
 | Písmo | K čemu | Pravidla |
 |---|---|---|
-| **Instrument Serif, kurzíva** | nadpis | vždy červeně (na černé světle červeně), max. **3–4 slova**, nikdy verzálkami, jen **jeden** nadpis na obrázek |
+| **Instrument Serif, kurzíva** | nadpis | vždy červeně (na černé světle červeně), max. **3 až 4 slova**, nikdy verzálkami, jen **jeden** nadpis na obrázek |
 | **Schibsted Grotesk** | všechen ostatní text | Black 900 ceny, ExtraBold 800 štítky VERZÁLKAMI s prostrkáním, SemiBold 600 odstavce |
 | **Fraunces** | jen logo | nikdy na jiný text |
 
@@ -78,6 +78,7 @@ Všechna písma jsou zdarma na Google Fonts.
 ## 6. Grafické zákazy
 
 - Žádné **tečky mezi slovy** („Vlassalon · Prostějov“ ❌ → „Vlassalon, Prostějov“ ✅).
+- Žádné **pomlčky** v textu na obrázcích ani v popiscích. Rozsahy psát slovem („2 až 4 dny“, ne „2–4 dny“), oddělení řešit mezerou, novým řádkem nebo čárkou.
 - Žádná zrnitost, šum, textura papíru, lepicí páska, stíny pod textem, rámečky.
 - Žádné emoji v grafice.
 - Slidy v carouselu se **nečíslují** („1/3“ ❌).
@@ -102,7 +103,7 @@ Shora dolů:
 1. Štítek `STŘIHOPIS`: Schibsted ExtraBold 22 px, verzálky, prostrkání 0,24 em, 55 % průhlednost, na střed, 84 px od horního okraje.
 2. Ilustrace hlavy zezadu: na střed, šířka zhruba 430 px, začíná zhruba 150 px od horního okraje.
 3. Název střihu: Instrument Serif kurzíva, červeně, zhruba 200 px, na střed, horní hrana zhruba 740 px.
-4. Tabulka od 1000 px, okraje 150 px, tři řádky oddělené tenkou linkou (např. Nahoře 2–5 cm / Údržba 3 týdny / Cena 179 Kč).
+4. Tabulka od 1000 px, okraje 150 px, tři řádky oddělené tenkou linkou (např. Nahoře 2 až 5 cm / Údržba 3 týdny / Cena 179 Kč).
 
 Na černém pozadí se ilustrace i nadpis dělají ve světle červené `#E0525C`, text v krémové.
 
@@ -118,17 +119,17 @@ Na černém pozadí se ilustrace i nadpis dělají ve světle červené `#E0525C
 
 | Střih | Délka nahoře | Údržba | Cena |
 |---|---|---|---|
-| Skin fade | 2–5 cm | 3 týdny | 179 Kč |
-| Taper | 4–8 cm | 5 týdnů | 179 Kč |
-| Crop | 3–4 cm | 4 týdny | 179 Kč |
-| Buzz cut | délka 3–9 mm | 2 týdny | 179 Kč |
-| Klasika | 4–6 cm | 5 týdnů | 179 Kč |
-| Vousy strojkem | – | – | 100 Kč |
+| Skin fade | 2 až 5 cm | 3 týdny | 179 Kč |
+| Taper | 4 až 8 cm | 5 týdnů | 179 Kč |
+| Crop | 3 až 4 cm | 4 týdny | 179 Kč |
+| Buzz cut | délka 3 až 9 mm | 2 týdny | 179 Kč |
+| Klasika | 4 až 6 cm | 5 týdnů | 179 Kč |
+| Vousy strojkem |  |  | 100 Kč |
 
 ### 7b. Šablona Z KŘESLA (deník)
 
 - Vlevo nahoře štítek `Z KŘESLA` (stejný styl jako u Střihopisu), pod ním den v týdnu písmem Instrument Serif kurzíva červeně („Úterý“).
-- Pod tím 1–3 krátké věty Schibsted SemiBold zhruba 52 px, zarovnané vlevo, okraj 110 px.
+- Pod tím 1 až 3 krátké věty Schibsted SemiBold zhruba 52 px, zarovnané vlevo, okraj 110 px.
 - Vlevo dole podpis „Káťa“ červeně, Schibsted Bold.
 - Varianta **PTÁTE SE:** červené pozadí, krémový text, velká otázka (Schibsted ExtraBold zhruba 92 px) a krátká odpověď dole.
 - **Příběhy musí být skutečné a od Káti.** ChatGPT smí pomoct s formulací, ale nevymýšlí historky, zákazníky ani recenze.
@@ -154,17 +155,17 @@ Nepoužívej slova cinematic, moody, luxury, premium, bokeh, golden hour.
 
 ```
 [Hlavní myšlenka v 1 větě.]
-[1–2 věty Káťiným hlasem, první osoba, tykání.]
+[1 až 2 věty Káťiným hlasem, první osoba, tykání.]
 [Výzva: Objednávky v DM nebo na 777 787 147. / Ulož si to.]
 ```
 
-Max. 1 emoji. Hashtagy max. 3–5 a lokální (#prostejov #barberprostejov).
+Max. 1 emoji. Hashtagy max. 3 až 5 a lokální (#prostejov #barberprostejov).
 
 ## 10. Kontrola před zveřejněním
 
 - [ ] Jen barvy z bodu 3, žádná zlatá.
-- [ ] Max. jeden nadpis (Instrument Serif kurzíva), max. 3–4 slova.
-- [ ] Žádné tečky mezi slovy, žádné nůžky, žádné číslování.
+- [ ] Max. jeden nadpis (Instrument Serif kurzíva), max. 3 až 4 slova.
+- [ ] Žádné tečky ani pomlčky mezi slovy, žádné nůžky, žádné číslování.
 - [ ] Ceny a údaje sedí s bodem 1.
 - [ ] Žádný generovaný člověk ani prostředí.
 - [ ] Důležitý obsah je uprostřed (ořez náhledu 3:4).
