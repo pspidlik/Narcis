@@ -17,12 +17,20 @@ NEPOUŽÍVEJ tato slova (dělají AI vzhled):
   cinematic, editorial, moody, premium, luxury, bokeh, warm tungsten,
   golden hour, magazine, 50mm, shallow depth of field
 
-Příklad (vybavení, bez lidí):
-  Real photograph, documentary style, shot on iPhone 15: top-down view of a
-  used barber workstation, black clipper with cable, plastic comb, spray bottle,
-  neck duster, cut hairs on light wood counter, messy towel at the edge,
-  window daylight mixed with ceiling LED, slightly tilted, unedited,
-  no illustration, no 3D render, photorealistic.
+ZÁTIŠÍ BEZ PROSTŘEDÍ A BEZ LIDÍ (to používáme)
+Jeden předmět shora na jednobarevném papíře v barvě značky + ostré světlo z okna.
+Pozadí střídej: krémová #f3ece2, karamelová #e6d0b1, téměř černá #1f1c1a.
+
+Příklad:
+  Real photograph, shot on iPhone 15, top-down: a used black hair clipper with
+  its cable on plain caramel tan colored paper (#e6d0b1), a few short cut hairs
+  scattered around, a small scratch on the clipper, hard window sunlight with a
+  soft shadow, slightly tilted framing, no background objects, no people,
+  unedited, no illustration, no 3D render, photorealistic, not a polished
+  product shot.
+
+Další předměty: břitva, hřeben, oprašovák, ručník, pomáda, vlasy na pláštěnce
+(makro), štětka. Vždy JEN předmět a papír, nic dalšího.
 
 PRAVIDLO: Generované fotky jen na atmosféru (nářadí, křeslo, interiér).
 Střihy, Káťu a zákazníky vždy skutečně vyfotit. Generovaný střih vydávaný
