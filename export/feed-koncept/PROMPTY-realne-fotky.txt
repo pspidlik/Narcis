@@ -1,0 +1,29 @@
+JAK GENEROVAT FOTKY, KTERÉ NEVYPADAJÍ JAKO AI
+(funguje ve Figma AI i v ChatGPT)
+
+Začni vždy takhle:
+  "Real photograph, documentary style, shot on iPhone 15:"
+
+Pak popiš scénu obyčejně, ne luxusně (malý český salon, LED světlo ze stropu, bílá zeď).
+
+Přidej nedokonalosti:
+  loose cut hairs on skin and cape, visible skin pores, small redness,
+  slight motion blur, slightly off-center framing, harsh overhead LED light
+
+Na konec vždy:
+  "unedited, no illustration, no painting, no 3D render, photorealistic"
+
+NEPOUŽÍVEJ tato slova (dělají AI vzhled):
+  cinematic, editorial, moody, premium, luxury, bokeh, warm tungsten,
+  golden hour, magazine, 50mm, shallow depth of field
+
+Příklad (vybavení, bez lidí):
+  Real photograph, documentary style, shot on iPhone 15: top-down view of a
+  used barber workstation, black clipper with cable, plastic comb, spray bottle,
+  neck duster, cut hairs on light wood counter, messy towel at the edge,
+  window daylight mixed with ceiling LED, slightly tilted, unedited,
+  no illustration, no 3D render, photorealistic.
+
+PRAVIDLO: Generované fotky jen na atmosféru (nářadí, křeslo, interiér).
+Střihy, Káťu a zákazníky vždy skutečně vyfotit. Generovaný střih vydávaný
+za Káťinu práci = klamání zákazníků.
