@@ -1,0 +1,145 @@
+STŘIHOPIS: PROMPT PRO CHATGPT + DESIGN SYSTÉM
+barber by kate · Kateřina Šťastná
+
+==================================================================
+JAK NA TO (důležité)
+==================================================================
+1. ChatGPT generuje JEN ilustraci hlavy, žádný text.
+   České znaky (ř, ů, ě) a písmo Mea Culpa neumí spolehlivě.
+   Text (název střihu a tabulka) se doplní v Canvě nebo ho dodělám já.
+2. Všechny hlavy generuj v JEDNOM chatu. Model si pak drží
+   stejný styl. Začni promptem 1, další střihy dávej promptem 2.
+3. Hlavu chceš na čistém pozadí, aby šla vložit do šablony.
+
+==================================================================
+PROMPT 1: první obrázek (vlož celý)
+==================================================================
+Create a minimalist editorial line illustration of a man's head seen
+exactly from behind (back view), centered, with neck and the start of
+the shoulders. This is the first image of a consistent series for a
+barber's Instagram, so keep the style simple and repeatable.
+
+Style:
+- Single color only: deep red #A51C29 on a flat cream background #F3ECE2.
+- Thin, even, slightly hand-drawn line (like a fine ink pen), no sketchy
+  double lines, no shading, no texture, no paper grain.
+- The hair is a flat red fill that shows the haircut shape. Where the
+  hair is cut short, the fill fades smoothly into the cream background.
+- Simple ears as small outlined arcs. Neck as two lines. Shoulders as one
+  gentle curved line at the bottom.
+- No face, no facial features, no skin color, no other colors, no text,
+  no letters, no logo, no frame, no shadow.
+- Lots of empty space around the head. The head takes about 45 % of the
+  image height, placed in the upper-middle part (leave the bottom third
+  empty for text added later).
+- Portrait format 4:5.
+
+Haircut for this image: SKIN FADE. Hair on top 2–5 cm, fully red fill
+at the crown, fading to nothing (bare skin) above the ears and at the
+neckline. Sharp clean neckline.
+
+==================================================================
+PROMPT 2: další střihy (v tom samém chatu)
+==================================================================
+Same illustration, exactly the same style, line weight, colors, size,
+position and empty space. Only change the haircut to: [STŘIH]
+
+Doplň místo [STŘIH] jeden z těchto řádků:
+
+TAPER: longer hair on top 4–8 cm, full red fill, gradually thinner only
+at the very bottom near the neck and above the ears, natural soft
+neckline.
+
+CROP: textured short hair 3–4 cm with a short straight fringe visible as
+a short horizontal edge at the top, sides faded medium high.
+
+BUZZ CUT: very short even hair all over, the whole hair area is a light
+uniform red tint (about 30 % strength), no fade, clean neckline.
+
+CLASSIC SIDE PART (klasika): hair 4–6 cm combed to one side, visible
+part line as a thin cream line on the left, sides short but not faded to
+skin, tapered neckline.
+
+MULLET: shorter on top and sides, clearly longer hair falling to the
+neck at the back, red fill continuing down over the neck.
+
+LONG HAIR TRIM (dlouhé vlasy): hair to the shoulders, full red fill,
+ends slightly uneven.
+
+BEARD (vousy, pohled z profilu): same style but the head seen from the
+side (profile, facing right), short hair, a neat full beard shown as red
+fill along the jaw. No facial features other than the outline.
+
+==================================================================
+PROMPT 3: když se styl rozjede
+==================================================================
+This drifted from the series style. Go back to the first image's style
+exactly: single red #A51C29 line and fill on flat cream #F3ECE2, no
+shading, no extra details, same size and position. Keep only the
+haircut change.
+
+==================================================================
+DESIGN SYSTÉM (pro kartu Střihopisu)
+==================================================================
+
+FORMÁT
+- Příspěvek 1080 × 1350 px (4:5).
+- Mřížka na profilu ořízne náhled na 3:4. Důležité věci drž uprostřed,
+  nic podstatného do 70 px od levého a pravého okraje.
+
+BARVY (jen tyhle)
+- Krémová       #F3ECE2   hlavní pozadí
+- Karamelová    #E6D0B1   druhé pozadí
+- Černá         #1F1C1A   třetí pozadí, text na světlém
+- Červená       #A51C29   ilustrace a nadpis na světlém pozadí
+- Světle červená #E0525C  ilustrace a nadpis na černém pozadí
+- Žádná zlatá, žádné jiné barvy.
+
+Pořadí pozadí ve feedu střídej: krémová → karamelová → černá.
+Na černém pozadí přebarvi ilustraci na #E0525C.
+
+PÍSMA
+- Mea Culpa: jen název střihu. Max. 3 slova. Velikost asi 200 px.
+  V Canvě zúžit na 86 % šířky (nebo nechat, pokud to nejde).
+- Schibsted Grotesk: všechno ostatní.
+    štítek nahoře „STŘIHOPIS“: 22 px, ExtraBold, velká písmena,
+      prostrkání 0,24 em, 55 % průhlednost, na střed, 84 px od horního okraje
+    tabulka: 30 px, popisky Regular 60 % průhlednost, hodnoty Bold
+- Fraunces: jen logo. Nikdy na nadpisy.
+
+ROZLOŽENÍ KARTY (shora dolů)
+1. Štítek STŘIHOPIS: 84 px od horního okraje, na střed.
+2. Ilustrace hlavy: šířka zhruba 430 px, na střed, začíná zhruba 150 px
+   od horního okraje.
+3. Název střihu (Mea Culpa): na střed, horní hrana zhruba 740 px.
+4. Tabulka: od 1000 px, okraje 150 px zleva i zprava.
+   Tři řádky, každý oddělený tenkou linkou (barva textu, 13 % průhlednost):
+     Nahoře   2–5 cm
+     Údržba   3 týdny
+     Cena     179 Kč
+   (u buzz cutu místo „Nahoře“ napiš „Délka“)
+
+PRAVIDLA
+- Žádné tečky mezi slovy (ne „střih · vousy · styling“).
+- Žádná zrnitost, páska, textura papíru, stíny.
+- Žádné nůžky (ani v logu, ani jako ikona).
+- Žádné číslování karet („1/12“ apod.).
+- Na kartu nedávej telefon ani adresu. Ty patří do popisku a bia.
+- Max. 1 emoji v popisku.
+- Ilustrace je vždy kresba, nikdy fotorealistická hlava.
+- Ceny musí sedět s ceníkem: pánský střih 179 Kč, vousy strojkem 100 Kč,
+  mytí 50 Kč.
+
+ÚDAJE PRO JEDNOTLIVÉ STŘIHY (návrh, ověř s Káťou)
+- Skin fade   nahoře 2–5 cm   údržba 3 týdny   179 Kč
+- Taper       nahoře 4–8 cm   údržba 5 týdnů   179 Kč
+- Crop        nahoře 3–4 cm   údržba 4 týdny   179 Kč
+- Buzz cut    délka 3–9 mm    údržba 2 týdny   179 Kč
+- Klasika     nahoře 4–6 cm   údržba 5 týdnů   179 Kč
+- Vousy       strojkem                           100 Kč
+
+POPISEK K PŘÍSPĚVKU (šablona)
+  [Název střihu]. [1–2 věty, pro koho je a jak ho nosit, Káťiným hlasem.]
+  Na údržbu se stav po [X] týdnech.
+  Objednávky v DM nebo na 777 787 147.
+  Ulož si to, ať to máš u sebe, až budeš vysvětlovat, co chceš.
