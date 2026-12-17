@@ -14,12 +14,12 @@ def nt(title,body,t,extra=''):
 X,W=140,800
 html=f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#f3ece2;font-family:Inter">
 <div style="position:absolute;left:{X}px;top:110px;width:{W}px;height:1700px;border-radius:128px;background:#1f1c1a;padding:20px;box-shadow:0 40px 90px #1f1c1a40, inset 0 0 0 3px #4a433e">
-<div style="position:relative;width:100%;height:100%;border-radius:110px;overflow:hidden;background:radial-gradient(120% 70% at 50% 0%,#efdcc0 0%,#e6d0b1 45%,#d9bb94 100%)">
+<div style="position:relative;width:100%;height:100%;border-radius:110px;overflow:hidden;background:#e6d0b1 url(/tmp/claude-0/-home-user-Narcis/ba15234f-a731-5aeb-99e4-8712868c2906/scratchpad/ui/len.png) center/cover">
  <div style="position:absolute;top:30px;left:50%;transform:translateX(-50%);width:232px;height:68px;border-radius:34px;background:#000"></div>
  <div style="position:absolute;top:50px;right:62px;display:flex;gap:12px;align-items:center">{sig}{wifi}{bat}</div>
  <svg style="position:absolute;top:118px;left:50%;transform:translateX(-50%)" width="26" height="34" viewBox="0 0 26 34"><path d="M6 15V10a7 7 0 0114 0v5" stroke="{INK}" stroke-width="3.5" fill="none"/><rect x="1" y="14" width="24" height="19" rx="5" fill="{INK}"/></svg>
  <div style="position:absolute;top:166px;left:0;right:0;text-align:center;font-size:38px;font-weight:600;color:{INK}cc">pátek 18. prosince</div>
- <div style="position:absolute;top:200px;left:0;right:0;text-align:center;font-size:250px;font-weight:600;letter-spacing:-.03em;line-height:1;color:#a51c29">9:41</div>
+ <div style="position:absolute;top:200px;left:0;right:0;text-align:center;font-size:250px;font-weight:600;letter-spacing:-.03em;line-height:1;color:#1f1c1a">9:41</div>
  <div style="position:absolute;top:490px;left:60px;right:60px;padding:16px 30px;border-radius:34px;background:rgba(251,248,243,.45);backdrop-filter:blur(20px);color:{INK};display:flex;align-items:center;gap:28px">
    <svg width="40" height="36" viewBox="0 0 58 52"><path d="M25.5 4a4 4 0 017 0l23 40a4 4 0 01-3.5 6h-46A4 4 0 012.5 44z" fill="#a51c29"/><rect x="26.5" y="16" width="5" height="18" rx="2.5" fill="#fbf8f3"/><circle cx="29" cy="41" r="3.2" fill="#fbf8f3"/></svg><div style="font-size:34px"><span style="font-weight:600;opacity:.7">Štědrý den</span>&nbsp;&nbsp;<b style="font-weight:700">za 6 dní</b></div></div>
  <div style="position:absolute;top:740px;left:28px;right:28px">
@@ -27,5 +27,5 @@ html=f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidde
    {nt('barber.by.kate','<b style="font-weight:600">Věrnostní karta</b><br>Každý 6. střih u mě máš zdarma.','před 2 h','margin-top:-36px;padding-top:58px;transform:scale(.96);transform-origin:top center;position:relative;z-index:0;background:rgba(246,240,232,.66)')}
  </div>
 </div></div></div>'''
-open('lock.html','w').write(f'<!doctype html><meta charset="utf-8">{F}{html}')
-subprocess.run(['node',f'{D}/feed/shot1.js',f'{D}/ui/lock.html',f'{D}/ui/lock.png'],check=True)
+open('lockC.html','w').write(f'<!doctype html><meta charset="utf-8">{F}{html}')
+subprocess.run(['node',f'{D}/feed/shot1.js',f'{D}/ui/lockC.html',f'{D}/ui/lockC.png'],check=True)
