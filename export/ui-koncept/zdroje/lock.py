@@ -23,8 +23,8 @@ html=f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidde
  <div style="position:absolute;top:480px;left:60px;right:60px;padding:24px 34px;border-radius:34px;background:rgba(251,248,243,.45);backdrop-filter:blur(20px);color:{INK};display:flex;align-items:center;gap:28px">
    <svg width="58" height="52" viewBox="0 0 58 52"><path d="M25.5 4a4 4 0 017 0l23 40a4 4 0 01-3.5 6h-46A4 4 0 012.5 44z" fill="#a51c29"/><rect x="26.5" y="16" width="5" height="18" rx="2.5" fill="#fbf8f3"/><circle cx="29" cy="41" r="3.2" fill="#fbf8f3"/></svg><div><div style="font-size:28px;font-weight:600;opacity:.7">Štědrý den</div><div style="font-size:42px;font-weight:700">za 6 dní</div></div></div>
  <div style="position:absolute;top:740px;left:28px;right:28px">
-   {nt('barber.by.kate','<b style="font-weight:600">Čerstvě na Vánoce</b><br>Ještě mám pár volných míst před Štědrým dnem. Napiš mi do DM.','teď')}
-   {nt('barber.by.kate','<b style="font-weight:600">Věrnostní karta</b><br>Každý 6. střih u mě máš zdarma.','před 2 h','margin-top:14px')}
+   {nt('barber.by.kate','<b style="font-weight:600">Čerstvě na Vánoce</b><br>Ještě mám pár volných míst před Štědrým dnem. Napiš mi do DM.','teď','position:relative;z-index:1;box-shadow:0 10px 30px #1f1c1a1a')}
+   {nt('barber.by.kate','<b style="font-weight:600">Věrnostní karta</b><br>Každý 6. střih u mě máš zdarma.','před 2 h','margin-top:-36px;padding-top:58px;transform:scale(.96);transform-origin:top center;position:relative;z-index:0;background:rgba(246,240,232,.66)')}
  </div>
 </div></div></div>'''
 open('lock.html','w').write(f'<!doctype html><meta charset="utf-8">{F}{html}')
