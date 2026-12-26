@@ -2,7 +2,7 @@ NEDĚLE 27. 12.
 
 1) POST v 18:30
 Popisek:
-Na Silvestra čerstvě ostříhaný? Mezi svátky stříhám v pondělí, úterý i ve středu.
+Chceš být na Silvestra čerstvě ostříhaný? Mezi svátky stříhám v pondělí, úterý i ve středu.
 Napiš mi do DM nebo zavolej na 777 787 147.
 Pánský střih 179 Kč, Vlassalon, Prostějov
 
@@ -12,6 +12,11 @@ Hned po zveřejnění sdílej post do story (šipka pod postem → Přidat do p�
 Do volného místa pod „Napiš mi do DM“ dej nálepku „Zpráva“.
 Proběhlé nebo plné dny přeškrtni kreslítkem v Instagramu.
 Když je den plný, přepiš ho rovnou, ať nikdo nepíše zbytečně.
+
+ÚTERÝ 29. 12. v 18:30: CAROUSEL „Věty, které zná každý barber“ (export/trendy, slidy 1 až 6)
+Popisek:
+Která je tvoje? 😄
+Pošli to kámošovi, co chce vždycky „jen trochu zkrátit“.
 
 STŘEDA 30. 12. v 19:00: POST „Díky za prosinec“ (jeden obrázek)
 Čísla doplním 30. večer podle skutečnosti (ZAK, DNI, NAVRAT v zdroje/gen3.py).
