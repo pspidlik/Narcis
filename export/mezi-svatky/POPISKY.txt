@@ -12,3 +12,13 @@ Hned po zveřejnění sdílej post do story (šipka pod postem → Přidat do p�
 Do volného místa pod „Napiš mi do DM“ dej nálepku „Zpráva“.
 Proběhlé nebo plné dny přeškrtni kreslítkem v Instagramu.
 Když je den plný, přepiš ho rovnou, ať nikdo nepíše zbytečně.
+
+STŘEDA 30. 12. v 19:00: POST „Díky za prosinec“ (jeden obrázek)
+Čísla doplním 30. večer podle skutečnosti (ZAK, DNI, NAVRAT v zdroje/gen3.py).
+Popisek:
+Díky všem, kdo mi v prvních týdnech dali šanci.
+Do roku 2027 hlavně zdraví a dobré vlasy. Od [datum] zase stříhám.
+Káťa
+
+ČTVRTEK 31. 12. dopoledne: STORY „PF 2027“
+Bez popisku. Stačí ji dát, klidně s nálepkou „Zpráva“ dole.
