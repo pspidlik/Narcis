@@ -1,0 +1,93 @@
+BARBER BY KATE – BALÍČEK
+========================
+
+
+
+1) INSTAGRAM – PRVNÍ PŘÍSPĚVEK (složka 1-instagram-prvni-prispevek)
+-------------------------------------------------------------------
+Nahraj oba obrázky jako jeden příspěvek (carousel), v tomhle pořadí:
+  1-nova-barberka.png
+  2-cenik-kontakt.png
+
+Popisek (zkopíruj celý):
+
+Od 12. prosince stříhám chlapy ve Vlassalonu ✂️
+
+Pánský střih 179 Kč, úprava vousů strojkem 100 Kč. Každý 6. střih máš u mě zdarma a první razítko dostaneš hned.
+
+Objednávky beru už od 7. 12. Napiš mi do DM, volej +420 777 787 147 nebo se stav osobně.
+
+Vlassalon, Fanderlíkova 4600/7, Prostějov (3 min od zámku)
+
+#prostejov #barberprostejov #panskystrih #fade #barberbykate
+
+Před zveřejněním:
+  - Přidej polohu (Vlassalon nebo Prostějov).
+  - Po zveřejnění příspěvek připni na profil (tři tečky > Připnout).
+  - Zprávy: povol zprávy od všech a každý den koukni i do „Žádostí
+    o zprávu“, nové kontakty tam často padají.
+
+
+2) INSTAGRAM – PROFIL (složka 2-instagram-profil)
+-------------------------------------------------
+Profilová fotka: profilova-fotka.png (Instagram ji sám ořízne do kruhu).
+
+Bio (zkopíruj):
+
+Barberka Kateřina Šťastná ✂️
+Pánský střih 179 Kč, otevírám 12. 12.
+Vlassalon, Fanderlíkova 4600/7, Prostějov
+Objednávky přes DM nebo telefon
+
+Tip: přepni účet na profesionální (Nastavení > Typ účtu), kategorie
+„Holičství“, a přidej tlačítko „Zavolat“ s telefonem.
+
+Další příspěvek: představení. Tvoje skutečná fotka u křesla a pár vět
+o tobě (kde ses učila, co ráda stříháš).
+
+3) VĚRNOSTNÍ KARTA – TISK (složka 3-vernostni-karta-tisk)
+---------------------------------------------------------
+Do tiskárny pošli JEN tyto dva soubory:
+  karta-predni-85x55-spadavka3mm.pdf
+  karta-zadni-85x55-spadavka3mm.pdf
+(nahled-*.png jsou jen pro tebe, ty do tiskárny neposílej)
+
+Text do tiskárny:
+
+Věrnostní karty, oboustranný tisk, 85 × 55 mm, spadávka 3 mm je v PDF,
+rohy zaoblit 3 mm. Papír nenatíraný 350 g/m², bez laminace (bude se na
+ni razítkovat). Počet kusů: 250. Prosím o nátisk před tiskem.
+
+Na nátisku zkontroluj, jestli jsou dobře čitelné malé šedé popisky
+(JAK TO FUNGUJE, JMÉNO, VYDÁNO). Když ne, ozvi se, mám připravenou
+úpravu.
+
+Jak s kartou pracovat:
+  - Každý nový zákazník dostane kartu, první razítko (DÁREK) je už
+    předtištěné.
+  - Vždy vyplň JMÉNO a VYDÁNO (datum). Bez data neplatí 12 měsíců.
+  - Razítko za každý pánský střih, šestý střih je zdarma.
+  - Potřebuješ razítko (kulaté, červené).
+
+
+4) LOGO (složka 4-logo)
+-----------------------
+  logo.png / logo.svg            hlavní logo, na světlé (karamel, krémová)
+  logo-inverzni                  na černé ploše
+  logo-na-vysku                  do čtverce a úzkých míst
+  logo-mono-cerna / -kremova     jednobarevné (razítko, tisk, na fotku)
+  post-karamel.png               logo jako post 1080 × 1350
+  story-karamel.png              logo jako story 1080 × 1920
+
+PNG použij na Instagram a do mobilu. SVG pošli tiskárně nebo grafikovi,
+když po tobě budou chtít logo „v křivkách“ nebo „vektorově“.
+
+Logo nenatahuj, nepřebarvuj a nepiš ho ručně jiným písmem.
+
+
+5) CENY – DOMLUVA
+-----------------
+Na ceníku je: „Cena se může lišit podle časové náročnosti střihu.
+Vždy se domluvíme předem.“
+Takže když bude střih dražší, řekni cenu PŘED stříháním, nikdy až
+u placení. Dobré je mít jasné pravidlo, např. složitý střih +50 Kč.
