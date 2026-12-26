@@ -25,11 +25,11 @@ P={
 '1-NE-27-12-post-mezi-svatky':(1080,1350,'bg-post.png',head(96,118)+f'''
 <div style="position:absolute;top:470px;left:96px;right:96px">{card}</div>
 <div style="position:absolute;top:1066px;left:96px;right:96px">{dm}</div>
-<div style="position:absolute;top:1200px;left:96px;right:96px;font-size:30px;font-weight:600;opacity:.75">nebo zavolej 777 787 147</div>'''),
+<div style="position:absolute;top:1212px;left:96px;right:96px;display:flex;justify-content:space-between;font-size:30px;font-weight:600;line-height:1.35"><div>nebo zavolej<br>777 787 147</div><div style="text-align:right">Vlassalon<br>Fanderlíkova 4600/7, Prostějov</div></div>'''),
 '2-NE-27-12-story-mezi-svatky':(1080,1920,'bg-story.png',head(250,128)+f'''
 <div style="position:absolute;top:660px;left:90px;right:90px">{card}</div>
 <div style="position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:38px;font-weight:700">Napiš mi do DM</div>
-<div style="position:absolute;top:1640px;left:0;right:0;text-align:center;font-size:30px;font-weight:600;opacity:.7">Pánský střih 179 Kč<br>Vlassalon, Prostějov</div>''')}
+<div style="position:absolute;top:1640px;left:0;right:0;text-align:center;font-size:30px;font-weight:600;opacity:.7">Pánský střih 179 Kč<br>Vlassalon, Fanderlíkova 4600/7, Prostějov</div>''')}
 for n,(w,h,bg,b) in P.items():
     p=f'{H}/{n}.html';open(p,'w').write(page(w,h,bg,b))
     subprocess.run(['node',f'{H}/shot.js',p,f'{OUT}/{n}.png',str(w),str(h)],check=True)
