@@ -21,7 +21,15 @@ def head(top,size):
 <div style="font-size:24px;font-weight:800;letter-spacing:.24em;opacity:.6">MEZI SVÁTKY STŘÍHÁM</div>
 <div style="margin-top:22px;font-family:'Instrument Serif';font-style:italic;font-size:{size}px;line-height:1;letter-spacing:-.01em">Na Silvestra čerstvě ostříhaný?</div></div>'''
 def page(w,h,bg,inner): return f'<!doctype html><meta charset="utf-8">{F}<div style="width:{w}px;height:{h}px;position:relative;overflow:hidden;background:#1a1412 url({H}/{bg}) center/cover;color:{CR};font-family:\'Schibsted Grotesk\'"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,12,.7) 0%,rgba(20,14,12,.25) 38%,rgba(20,14,12,.15) 60%,rgba(20,14,12,.65) 100%)"></div>{inner}</div>'
+tel=f'<svg width="38" height="38" viewBox="0 0 24 24"><path fill="{CR}" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>'
+call=f'''<div style="{GL};border-radius:999px;padding:16px 16px 16px 40px;display:flex;align-items:center;gap:20px">
+<div style="flex:1;font-size:36px;font-weight:700">Zavolej mi 777 787 147</div>
+<div style="width:82px;height:82px;border-radius:50%;background:{RED};display:flex;align-items:center;justify-content:center">{tel}</div></div>'''
 P={
+'1-NE-27-12-FACEBOOK-mezi-svatky':(1080,1350,'bg-post.png',head(96,118)+f'''
+<div style="position:absolute;top:470px;left:96px;right:96px">{card}</div>
+<div style="position:absolute;top:1066px;left:96px;right:96px">{call}</div>
+<div style="position:absolute;top:1212px;left:96px;right:96px;display:flex;justify-content:space-between;font-size:28px;font-weight:600;line-height:1.4"><div>nebo mi napiš na Instagram<br>@barber.by.kate</div><div style="text-align:right">Vlassalon<br>Fanderlíkova 4600/7, Prostějov</div></div>'''),
 '1-NE-27-12-post-mezi-svatky':(1080,1350,'bg-post.png',head(96,118)+f'''
 <div style="position:absolute;top:470px;left:96px;right:96px">{card}</div>
 <div style="position:absolute;top:1066px;left:96px;right:96px">{dm}</div>
