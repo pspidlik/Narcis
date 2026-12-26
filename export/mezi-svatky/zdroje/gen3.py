@@ -16,7 +16,7 @@ post=f'''<div style="position:absolute;top:96px;left:96px;right:96px">
 <div style="font-size:24px;font-weight:800;letter-spacing:.24em;opacity:.55">PROSINEC V ČÍSLECH</div>
 <div style="margin-top:20px;font-family:'Instrument Serif';font-style:italic;font-size:118px;line-height:1">Díky, že jste přišli</div></div>
 <div style="position:absolute;top:380px;left:96px;right:96px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
-{tile(ZAK,'ostříhaných chlapů',True)}{tile('12. 12.','první den v křesle')}{tile(DNI,'dní stříhání')}</div>
+{tile(ZAK,'zatím vás přišlo',True)}{tile('12. 12.','první den v křesle')}{tile(DNI,'dní stříhání')}</div>
 <div style="position:absolute;bottom:96px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:flex-end">
 <div><div style="font-family:'Instrument Serif';font-style:italic;font-size:72px;line-height:1">PF 2027</div><div style="margin-top:12px;font-size:30px;font-weight:600;opacity:.7">Od {NAVRAT} zase stříhám</div></div>
 <div style="font-family:'Mea Culpa';font-size:104px;line-height:.8;color:{RED}">Káťa</div></div>'''
